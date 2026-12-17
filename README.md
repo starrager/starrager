@@ -33,6 +33,7 @@ Documentation  Swagger (OpenAPI)
 Integrations   Telegram · imgBB · GigaChat · Resend
 Deployment     Vercel · Render · Neon · Docker
 Security       CORS · Rate Limiting · JWT middleware
+```
 
 ## Contact
 
